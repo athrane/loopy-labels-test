@@ -1,9 +1,13 @@
 ---
 id: 003-plum-note
 kind: pr
-status: planned
-statusSince: 2026-12-26
+status: reviewed
+statusSince: 2026-12-27
 issue: 3
+review:
+  verdict: approve
+  report: .requirements/reviews/003-plum-note-review-report.md
+  commit: c735ea1246d15a1f85f0c01b5d241806744d7501
 ---
 # fix(notes): Add the missing note about plums
 
@@ -49,8 +53,10 @@ No tests: the repository has none. `node check.mjs` passes.
 Closes #3
 
 ## Checklist
-- [ ] The validate command passes
+- [x] The validate command passes
 
 ## Additional Notes
 
 Nothing else changes.
+
+**Implementation differed from the plan in these places (`2026-12-27`):** none. Manual check 1 ran: `notes/plums.md` is there, with a level 1 heading and one sentence.
