@@ -54,3 +54,7 @@ Closes #1
 ## Additional Notes
 
 Nothing else changes.
+
+For the check of the issue sync: a link to [the README](../../README.md), a picture, and a mention of @athrane.
+
+![A red apple](../../images/apple.png)
