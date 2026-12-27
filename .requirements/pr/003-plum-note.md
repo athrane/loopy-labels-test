@@ -1,9 +1,13 @@
 ---
 id: 003-plum-note
 kind: pr
-status: implemented
+status: reviewed
 statusSince: 2026-12-27
 issue: 3
+review:
+  verdict: approve
+  report: .requirements/reviews/003-plum-note-review-report.md
+  commit: c735ea1246d15a1f85f0c01b5d241806744d7501
 ---
 # fix(notes): Add the missing note about plums
 
