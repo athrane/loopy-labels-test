@@ -1,8 +1,8 @@
 ---
 id: 002-pear-note
 kind: pr
-status: planned
-statusSince: 2026-12-26
+status: merged
+statusSince: 2026-12-27
 issue: 2
 ---
 # feat(notes): Add a note about pears
