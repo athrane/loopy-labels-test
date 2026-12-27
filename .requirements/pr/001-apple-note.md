@@ -60,3 +60,5 @@ For the check of the issue sync: a link to [the README](../../README.md), a pict
 ![A red apple](../../images/apple.png)
 
 Check 3: this sentence was added to the file.
+
+Check 6: this sentence was added while the end marker was missing.
