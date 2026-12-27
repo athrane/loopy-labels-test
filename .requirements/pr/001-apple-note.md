@@ -58,3 +58,5 @@ Nothing else changes.
 For the check of the issue sync: a link to [the README](../../README.md), a picture, and a mention of @athrane.
 
 ![A red apple](../../images/apple.png)
+
+Check 3: this sentence was added to the file.
